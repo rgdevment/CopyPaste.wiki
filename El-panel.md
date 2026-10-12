@@ -2,6 +2,8 @@
 
 El panel es CopyPaste. Aparece con `Ctrl+Alt+V` (Windows) o `⌃⌥V` (Mac) sobre lo que estabas haciendo, y lo que eliges se pega en esa misma app, no en una ventana que después tienes que cerrar.
 
+![El panel de CopyPaste con el historial de lo copiado](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/es-1-hero.png)
+
 ## Buscar
 
 El buscador tiene el foco desde que se abre el panel: **solo escribe**. No hace falta hacer clic.

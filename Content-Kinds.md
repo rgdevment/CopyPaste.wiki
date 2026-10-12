@@ -2,6 +2,8 @@
 
 CopyPaste looks at what you copied and recognises it on its own. Each kind has its own icon, filter, view, and its own ways to be [[pasted|Paste-As]].
 
+![Filtering the history with #image](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/en-2-filters.png)
+
 ## The fifteen kinds
 
 | Kind | Tag | What it recognises |

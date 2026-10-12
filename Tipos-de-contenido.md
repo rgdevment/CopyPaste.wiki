@@ -2,6 +2,8 @@
 
 CopyPaste mira lo que copiaste y lo reconoce solo. Cada tipo tiene su ícono, su filtro, su vista y sus propias formas de [[pegarse|Pegar-como]].
 
+![Filtrando el historial con #imagen](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/es-2-filters.png)
+
 ## Los quince tipos
 
 | Tipo | Etiqueta | Qué reconoce |

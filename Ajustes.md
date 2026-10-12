@@ -2,6 +2,8 @@
 
 Abre **Ajustes** desde el ícono de la bandeja o de la barra de menús (clic derecho › *Ajustes…*), o con `F1` desde el panel (`⌘,` en Mac).
 
+![La sección Apariencia de Ajustes](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/es-5-settings.png)
+
 No hay botones de *Guardar* ni *Cancelar*: cada cambio se aplica y se guarda en el momento.
 
 Ajustes tiene seis secciones.

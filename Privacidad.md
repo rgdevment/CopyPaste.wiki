@@ -2,6 +2,8 @@
 
 **Todo se queda en tu equipo.** CopyPaste no tiene cuentas, ni servidores, ni nube, ni telemetría, ni analítica. No es una promesa de marketing: el código es abierto y puedes revisarlo, o vigilar la red mientras lo usas.
 
+![CopyPaste es privado por diseño](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/es-4-privacy.png)
+
 La política completa está en [PRIVACY.md](https://github.com/rgdevment/CopyPaste/blob/main/PRIVACY.md). Esta página es el resumen práctico.
 
 ## Qué se guarda y dónde
