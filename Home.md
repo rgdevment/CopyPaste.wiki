@@ -20,8 +20,6 @@ You copy some text, then a link, then a screenshot… and when you need that fir
 
 It runs on **Windows** and **macOS**, it's free and open source, and nothing you copy ever leaves your computer.
 
-![The CoPanda panel showing the clipboard history](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/demo.gif)
-
 ## In 30 seconds
 
 1. [[Install it|Installation]] from the Microsoft Store or with Homebrew.

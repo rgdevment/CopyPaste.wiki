@@ -20,8 +20,6 @@ Copias un texto, después un enlace, después una captura… y cuando necesitas 
 
 Funciona en **Windows** y **macOS**, es gratis y de código abierto, y nada de lo que copias sale de tu equipo.
 
-![El panel de CoPanda con el historial de lo copiado](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/demo.gif)
-
 ## En 30 segundos
 
 1. [[Instálalo|Instalación]] desde la Microsoft Store o con Homebrew.
