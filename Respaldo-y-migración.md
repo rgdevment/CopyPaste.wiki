@@ -29,9 +29,9 @@ Al terminar te dice cuántos elementos llegaron y cuántos ya estaban.
 ## Pasar a otro equipo
 
 1. En el equipo de origen: **Exportar…** y guarda el `.cpbackup` en un pendrive o donde prefieras.
-2. En el equipo nuevo: instala CopyPaste y usa **Elegir archivo…**.
+2. En el equipo nuevo: instala CoPanda y usa **Elegir archivo…**.
 
-Funciona también entre Windows y Mac. Si el archivo viene del otro sistema, CopyPaste te avisa que algo podría no pegarse igual: por ejemplo, la ruta de un archivo que solo existía en el otro equipo.
+Funciona también entre Windows y Mac. Si el archivo viene del otro sistema, CoPanda te avisa que algo podría no pegarse igual: por ejemplo, la ruta de un archivo que solo existía en el otro equipo.
 
 ## Venir desde CopyPaste 2
 
@@ -58,11 +58,11 @@ Mientras cruza, el panel se detiene un momento y vuelve solo al terminar.
 
 ## Empezar de cero por completo
 
-1. Sal de CopyPaste: clic derecho en el ícono › *Salir de CopyPaste*.
+1. Sal de CoPanda: clic derecho en el ícono › *Salir de CoPanda*.
 2. Borra la carpeta de datos. **Ajustes › Historial › Carpeta de datos › Abrir carpeta** te lleva a ella:
    - Windows: `%LOCALAPPDATA%\CopyPaste\`
    - macOS: `~/Library/Application Support/CopyPaste/`
-3. Abre CopyPaste otra vez. Es como una instalación nueva, bienvenida incluida.
+3. Abre CoPanda otra vez. Es como una instalación nueva, bienvenida incluida.
 
 ## Qué hay en la carpeta de datos
 

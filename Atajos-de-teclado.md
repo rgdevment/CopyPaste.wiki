@@ -1,6 +1,6 @@
 # Atajos de teclado
 
-CopyPaste deja `Ctrl+V` en manos de la app donde estás y usa un solo atajo global propio: el que abre el panel. En Mac el panel responde a las teclas del Mac: `⌘` donde Windows usa `Ctrl`.
+CoPanda deja `Ctrl+V` en manos de la app donde estás y usa un solo atajo global propio: el que abre el panel. En Mac el panel responde a las teclas del Mac: `⌘` donde Windows usa `Ctrl`.
 
 También puedes ver esta lista dentro de la app, en **Ajustes › Atajos de teclado**.
 
@@ -8,12 +8,12 @@ También puedes ver esta lista dentro de la app, en **Ajustes › Atajos de tecl
 
 | Windows | macOS | Qué hace |
 | :-- | :-- | :-- |
-| `Ctrl+V` | `⌘V` | Pegar normal. CopyPaste no lo intercepta |
+| `Ctrl+V` | `⌘V` | Pegar normal. CoPanda no lo intercepta |
 | `Ctrl+Alt+V` | `⌃⌥V` | Abrir el panel |
 
 ### Cambiar el atajo del panel
 
-**Ajustes › Atajos de teclado › Atajo del panel › Cambiar**, y presiona la combinación que quieres. Si otro programa ya la usa, CopyPaste te avisa y te sugiere combinaciones libres en tu equipo.
+**Ajustes › Atajos de teclado › Atajo del panel › Cambiar**, y presiona la combinación que quieres. Si otro programa ya la usa, CoPanda te avisa y te sugiere combinaciones libres en tu equipo.
 
 > [!NOTE]
 > En CopyPaste 2 el atajo era `Ctrl+Alt+C`. En la 3 es `Ctrl+Alt+V`.

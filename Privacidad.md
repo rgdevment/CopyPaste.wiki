@@ -1,8 +1,8 @@
 # Privacidad
 
-**Todo se queda en tu equipo.** CopyPaste no tiene cuentas, ni servidores, ni nube, ni telemetría, ni analítica. No es una promesa de marketing: el código es abierto y puedes revisarlo, o vigilar la red mientras lo usas.
+**Todo se queda en tu equipo.** CoPanda no tiene cuentas, ni servidores, ni nube, ni telemetría, ni analítica. No es una promesa de marketing: el código es abierto y puedes revisarlo, o vigilar la red mientras lo usas.
 
-![CopyPaste es privado por diseño](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/es-4-privacy.png)
+![CoPanda es privado por diseño](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.2/es-4-privacy.png)
 
 La política completa está en [PRIVACY.md](https://github.com/rgdevment/CopyPaste/blob/main/PRIVACY.md). Esta página es el resumen práctico.
 
@@ -26,9 +26,9 @@ Todo vive en una carpeta, protegida por los permisos de tu usuario:
 | Ajustes | `config.toml` |
 | Registros: eventos y errores, **nunca lo que copiaste** | `logs/` |
 
-## Lo que CopyPaste no guarda
+## Lo que CoPanda no guarda
 
-Cuando una app marca lo que copia como secreto, CopyPaste **ni siquiera lo lee**: no lo guarda, no lo procesa, no lo escribe en disco. Así es como los gestores de contraseñas mantienen tus claves fuera del historial.
+Cuando una app marca lo que copia como secreto, CoPanda **ni siquiera lo lee**: no lo guarda, no lo procesa, no lo escribe en disco. Así es como los gestores de contraseñas mantienen tus claves fuera del historial.
 
 | Sistema | Marca que respeta |
 | :-- | :-- |
@@ -37,7 +37,7 @@ Cuando una app marca lo que copia como secreto, CopyPaste **ni siquiera lo lee**
 
 **Los límites, sin rodeos:**
 
-- La marca la pone **la otra app**, no CopyPaste. La mayoría de los gestores de contraseñas la ponen, pero depende de cada uno, de su versión y de sus ajustes.
+- La marca la pone **la otra app**, no CoPanda. La mayoría de los gestores de contraseñas la ponen, pero depende de cada uno, de su versión y de sus ajustes.
 - Lo que solo *parece* sensible no se detecta: una contraseña escrita en un archivo de texto y copiada desde ahí se guarda como cualquier texto.
 - **Pruébalo una vez con tu gestor**: copia una contraseña y revisa que no aparezca en el panel. Diez segundos, y te dice más que cualquier lista.
 
@@ -45,14 +45,14 @@ Si se te coló algo sensible, selecciónalo y bórralo con `Supr` (`⌘⌫` en M
 
 ## La única petición de red
 
-CopyPaste hace un solo tipo de petición, para saber si hay una versión nueva:
+CoPanda hace un solo tipo de petición, para saber si hay una versión nueva:
 
 - **Cuándo**: como máximo una vez al día, solo cuando abres **Ajustes › Acerca de**, o cuando presionas **Buscar ahora**. Nunca en segundo plano.
 - **Qué**: descarga un archivo público pequeño de GitHub con el número de la última versión. **No envía ningún dato tuyo.**
 - **Actualizar**: solo cuando presionas **Actualizar** se descarga el instalador. Su firma se verifica contra una llave pública que va dentro de la app antes de instalar nada.
 - **Microsoft Store**: no revisa nada; la Store entrega sus propias actualizaciones.
 
-Los enlaces de **Ajustes › Acerca de** (repositorio, patrocinio, etc.) y los que abres desde una tarjeta los abre tu navegador porque tú hiciste clic; CopyPaste no hace esas peticiones.
+Los enlaces de **Ajustes › Acerca de** (repositorio, patrocinio, etc.) y los que abres desde una tarjeta los abre tu navegador porque tú hiciste clic; CoPanda no hace esas peticiones.
 
 ## Texto en imágenes, sin nube
 
@@ -66,7 +66,7 @@ Los registros (`logs/cp-gui.log` y `logs/cp-panel.log`) guardan eventos y errore
 
 ## El historial de Windows (Win+V)
 
-CopyPaste funciona aparte del historial del portapapeles de Windows. Tus ajustes de CopyPaste no cambian el de Windows, ni al revés.
+CoPanda funciona aparte del historial del portapapeles de Windows. Tus ajustes de CoPanda no cambian el de Windows, ni al revés.
 
 ## Borrar todo
 

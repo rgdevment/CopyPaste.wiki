@@ -2,7 +2,7 @@
 
 ## The basics
 
-**Is CopyPaste free?**
+**Is CoPanda free?**
 Yes, completely. No premium tiers, no subscriptions, no locked features. You can use it anywhere, including across a whole company. The only thing that needs other terms is redistributing it inside a product of your own: see [COMMERCIAL.md](https://github.com/rgdevment/CopyPaste/blob/main/COMMERCIAL.md).
 
 **Do I need an account?**
@@ -37,10 +37,10 @@ On Windows, in `%LOCALAPPDATA%\CopyPaste\`; on macOS, in `~/Library/Application 
 ## Using it
 
 **Does it replace `Ctrl+V`?**
-No. `Ctrl+V` still pastes the last thing you copied, as always. CopyPaste opens with its own shortcut, `Ctrl+Alt+V` (`⌃⌥V` on a Mac).
+No. `Ctrl+V` still pastes the last thing you copied, as always. CoPanda opens with its own shortcut, `Ctrl+Alt+V` (`⌃⌥V` on a Mac).
 
 **Can it replace the Windows clipboard history (Win+V)?**
-Yes. Win+V keeps the last 25 items and forgets the unpinned ones when Windows restarts. CopyPaste keeps what you copy for as long as you choose, finds it in milliseconds and lets you pin, name and paste in another form. Since it uses its own shortcut, Win+V stays where it is.
+Yes. Win+V keeps the last 25 items and forgets the unpinned ones when Windows restarts. CoPanda keeps what you copy for as long as you choose, finds it in milliseconds and lets you pin, name and paste in another form. Since it uses its own shortcut, Win+V stays where it is.
 
 **How do I paste text only, without formatting?**
 Open the panel and press **Shift+Enter** (`⇧⏎` on a Mac). **Alt+Enter** (`⌥⏎`) offers the other forms: Markdown, formatted JSON, a colour in another notation, and so on. See [[Paste as…|Paste-As]].
@@ -77,4 +77,4 @@ No. Version 3 offers to bring it over, and version 2 is left untouched. See [[Ba
 Yes. The main difference: it is one app on Windows and macOS, it reads the text in your screenshots, it recognises fifteen kinds of content and it pastes the same card in another form. But each of those is better at something: CopyQ is scriptable and runs on Linux, Maccy is smaller and faster, Ditto syncs between computers. The [README](https://github.com/rgdevment/CopyPaste#alternatives) has an honest comparison.
 
 **Who is behind it?**
-A developer, not a company. CopyPaste started as a personal tool and was shared in case it helped someone else.
+A developer, not a company. CoPanda started as a personal tool and was shared in case it helped someone else.

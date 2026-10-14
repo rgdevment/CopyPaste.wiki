@@ -2,7 +2,7 @@
 
 La misma tarjeta se puede pegar de otra forma sin cambiar lo que está guardado. Copiaste un texto con negritas y lo necesitas limpio; copiaste un color en hex y tu CSS lo pide en `rgb()`; copiaste un JSON de una línea y quieres leerlo ordenado. Para eso está *Pegar como…*.
 
-![El menú Pegar como sobre un token](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/es-3-paste-as.png)
+![El menú Pegar como sobre un token](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.2/es-3-paste-as.png)
 
 ## Las tres formas de pegar
 

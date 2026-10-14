@@ -1,6 +1,6 @@
 # Instalación
 
-CopyPaste funciona en **Windows** y **macOS**. Hoy no hay versión para Linux ni para el celular.
+CoPanda funciona en **Windows** y **macOS**. Hoy no hay versión para Linux ni para el celular.
 
 | Sistema | Recomendado | Alternativa |
 | :-- | :-- | :-- |
@@ -13,7 +13,7 @@ CopyPaste funciona en **Windows** y **macOS**. Hoy no hay versión para Linux ni
 
 > [Instalar desde la Microsoft Store](https://apps.microsoft.com/detail/9NBJRZF3K856)
 
-**Instalador `.exe`**: descárgalo de [GitHub Releases](https://github.com/rgdevment/CopyPaste/releases/latest). Se llama `copypaste-installer-<versión>-windows-x86_64.exe`.
+**Instalador `.exe`**: descárgalo de [GitHub Releases](https://github.com/rgdevment/CopyPaste/releases/latest). Se llama `copanda-installer-<versión>-windows-x86_64.exe`.
 
 El instalador está firmado con un certificado propio, no con uno comprado, así que Windows y el navegador pueden advertirte. **Es normal**:
 
@@ -32,26 +32,26 @@ Si prefieres no ver esas advertencias, usa la Microsoft Store.
 **Homebrew** (recomendado): elige solo la versión para tu chip, Apple Silicon o Intel.
 
 ```sh
-brew tap rgdevment/tap && brew install --cask copypaste
+brew tap rgdevment/tap && brew install --cask copanda
 ```
 
-Después CopyPaste se actualiza solo desde **Ajustes › Acerca de**, y `brew upgrade --cask` también sigue funcionando.
+Después CoPanda se actualiza solo desde **Ajustes › Acerca de**, y `brew upgrade --cask` también sigue funcionando.
 
 **Imagen `.dmg`**: descárgala de [GitHub Releases](https://github.com/rgdevment/CopyPaste/releases/latest). Hay una por chip:
 
-- `copypaste-installer-<versión>-macos-aarch64.dmg` para Apple Silicon (M1, M2, M3…)
-- `copypaste-installer-<versión>-macos-x86_64.dmg` para Intel
+- `copanda-installer-<versión>-macos-aarch64.dmg` para Apple Silicon (M1, M2, M3…)
+- `copanda-installer-<versión>-macos-x86_64.dmg` para Intel
 
 ¿No sabes cuál tienes? Menú Apple › *Acerca de esta Mac*: si hay una línea **Chip** con Apple M1, M2…, es Apple Silicon; si hay una línea **Procesador** con Intel, es Intel.
 
-Abre el `.dmg` y arrastra CopyPaste a **Aplicaciones**. Ábrelo desde ahí, no desde la imagen montada.
+Abre el `.dmg` y arrastra CoPanda a **Aplicaciones**. Ábrelo desde ahí, no desde la imagen montada.
 
 ## Versiones de prueba
 
 Llegan antes que a nadie y pueden fallar. Si te animas:
 
 ```sh
-brew tap rgdevment/tap && brew install --cask copypaste-beta
+brew tap rgdevment/tap && brew install --cask copanda-beta
 ```
 
 En Windows, las versiones de prueba aparecen marcadas como *Pre-release* en [GitHub Releases](https://github.com/rgdevment/CopyPaste/releases). La Microsoft Store solo entrega versiones estables.
@@ -72,29 +72,29 @@ Cada versión trae un archivo `SHA256SUMS` con la suma de verificación de cada 
 En Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\copypaste-installer-3.1.4-windows-x86_64.exe -Algorithm SHA256
+Get-FileHash .\copanda-installer-3.2.0-windows-x86_64.exe -Algorithm SHA256
 ```
 
 En macOS:
 
 ```sh
-shasum -a 256 copypaste-installer-3.1.4-macos-aarch64.dmg
+shasum -a 256 copanda-installer-3.2.0-macos-aarch64.dmg
 ```
 
 Compara el resultado con la línea correspondiente de `SHA256SUMS`.
 
 ## Actualizaciones
 
-- **Microsoft Store**: la Store se encarga. CopyPaste no revisa nada por su cuenta.
-- **Homebrew y descarga directa**: entra a **Ajustes › Acerca de**. CopyPaste revisa como máximo una vez al día, solo cuando abres esa sección, o cuando presionas **Buscar ahora**. Si hay una versión nueva, aparece el botón **Actualizar**: se descarga, se verifica su firma, se instala y CopyPaste se reinicia solo.
+- **Microsoft Store**: la Store se encarga. CoPanda no revisa nada por su cuenta.
+- **Homebrew y descarga directa**: entra a **Ajustes › Acerca de**. CoPanda revisa como máximo una vez al día, solo cuando abres esa sección, o cuando presionas **Buscar ahora**. Si hay una versión nueva, aparece el botón **Actualizar**: se descarga, se verifica su firma, se instala y CoPanda se reinicia solo.
 
 Nada se descarga ni se instala sin que lo pidas. Los detalles están en [[Privacidad]].
 
 ## Desinstalar
 
-**Windows**: *Configuración › Aplicaciones › Aplicaciones instaladas*, busca CopyPaste y elige *Desinstalar*.
+**Windows**: *Configuración › Aplicaciones › Aplicaciones instaladas*, busca CoPanda y elige *Desinstalar*.
 
-**macOS**: cierra CopyPaste desde la barra de menús y arrastra la app de *Aplicaciones* a la papelera. Si lo instalaste con Homebrew: `brew uninstall --cask copypaste`.
+**macOS**: cierra CoPanda desde la barra de menús y arrastra la app de *Aplicaciones* a la papelera. Si lo instalaste con Homebrew: `brew uninstall --cask copanda`.
 
 Desinstalar **no borra tu historial**: si reinstalas, lo encuentras como lo dejaste. Para irte del todo, borra también la carpeta de datos:
 

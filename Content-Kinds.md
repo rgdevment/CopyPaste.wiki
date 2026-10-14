@@ -1,8 +1,8 @@
 # Content kinds
 
-CopyPaste looks at what you copied and recognises it on its own. Each kind has its own icon, filter, view, and its own ways to be [[pasted|Paste-As]].
+CoPanda looks at what you copied and recognises it on its own. Each kind has its own icon, filter, view, and its own ways to be [[pasted|Paste-As]].
 
-![Filtering the history with #image](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/en-2-filters.png)
+![Filtering the history with #image](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.2/en-2-filters.png)
 
 ## The fifteen kinds
 
@@ -42,7 +42,7 @@ All of that happens **on your computer**: the image is not uploaded anywhere to 
 
 ## What is not kept
 
-If an app marks what it copies as **secret**, CopyPaste doesn't even read it. Most password managers, such as 1Password or Bitwarden, do this.
+If an app marks what it copies as **secret**, CoPanda doesn't even read it. Most password managers, such as 1Password or Bitwarden, do this.
 
 But note: a password you copy from a text file carries no such mark and is kept like any other text. Tokens have a kind of their own precisely so they're easy to find (`#token`) and delete. More in [[Privacy]].
 

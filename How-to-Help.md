@@ -1,6 +1,6 @@
 # How to help
 
-CopyPaste improves through real use. Every contribution counts, even if you do not write code.
+CoPanda improves through real use. Every contribution counts, even if you do not write code.
 
 | What you want | How |
 | :-- | :-- |
@@ -13,7 +13,7 @@ CopyPaste improves through real use. Every contribution counts, even if you do n
 
 ## Translating
 
-Today CopyPaste speaks Spanish (Chile) and English (US). The strings are not in a separate translation file: each phrase lives in the code next to its twin, as `("español", "english")` in Rust and as two objects with the same keys in TypeScript.
+Today CoPanda speaks Spanish (Chile) and English (US). The strings are not in a separate translation file: each phrase lives in the code next to its twin, as `("español", "english")` in Rust and as two objects with the same keys in TypeScript.
 
 Adding a third language means that pair becomes a list, so **open an issue first** to agree on the shape before translating 300 strings.
 
@@ -22,7 +22,7 @@ If you translate:
 - keep phrases short: screen space is limited;
 - use a neutral tone, addressing the reader informally;
 - keep placeholders such as `{one}`;
-- do not translate proper names (CopyPaste, Windows…);
+- do not translate proper names (CoPanda, Windows…);
 - change what the keys say, never the keys.
 
 The details, with the list of files, are in the [README](https://github.com/rgdevment/CopyPaste#localization-help-translate-copypaste).

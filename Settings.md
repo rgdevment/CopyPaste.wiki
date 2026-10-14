@@ -2,7 +2,7 @@
 
 Open **Settings** from the tray or menu bar icon (right click › *Settings…*), or with `F1` from the panel (`⌘,` on a Mac).
 
-![The Appearance section of Settings](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/en-5-settings.png)
+![The Appearance section of Settings](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.2/en-5-settings.png)
 
 There are no *Save* or *Cancel* buttons: every change applies and is saved on the spot.
 
@@ -12,13 +12,13 @@ Settings has six sections.
 
 **Language**
 
-- **Language**: English or Spanish. By default, *System*: if your computer is set to Spanish (from any country), CopyPaste speaks Spanish; in any other language, it speaks English.
+- **Language**: English or Spanish. By default, *System*: if your computer is set to Spanish (from any country), CoPanda speaks Spanish; in any other language, it speaks English.
 
 **Behaviour**
 
-- **Start at login**: CopyPaste opens when you log in and waits in the tray. It needs no administrator rights.
+- **Start at login**: CoPanda opens when you log in and waits in the tray. It needs no administrator rights.
 - **Hide when you click elsewhere**: the panel goes away on its own as soon as you click another window.
-- **Permission to paste** (Mac only): shows whether macOS gave CopyPaste the Accessibility permission. Without it, what you pick stays on the clipboard for you to paste. The **Grant** button takes you to System Settings. More in [[First steps|First-Steps#on-a-mac-permission-to-paste]].
+- **Permission to paste** (Mac only): shows whether macOS gave CoPanda the Accessibility permission. Without it, what you pick stays on the clipboard for you to paste. The **Grant** button takes you to System Settings. More in [[First steps|First-Steps#on-a-mac-permission-to-paste]].
 
 ## Appearance
 

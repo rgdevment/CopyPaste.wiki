@@ -1,6 +1,6 @@
 # Keyboard shortcuts
 
-CopyPaste leaves `Ctrl+V` to the app you're in and uses a single global shortcut of its own: the one that opens the panel. On a Mac the panel answers to Mac keys: `⌘` where Windows uses `Ctrl`.
+CoPanda leaves `Ctrl+V` to the app you're in and uses a single global shortcut of its own: the one that opens the panel. On a Mac the panel answers to Mac keys: `⌘` where Windows uses `Ctrl`.
 
 You can also see this list inside the app, in **Settings › Keyboard shortcuts**.
 
@@ -8,12 +8,12 @@ You can also see this list inside the app, in **Settings › Keyboard shortcuts*
 
 | Windows | macOS | What it does |
 | :-- | :-- | :-- |
-| `Ctrl+V` | `⌘V` | Normal paste. CopyPaste doesn't intercept it |
+| `Ctrl+V` | `⌘V` | Normal paste. CoPanda doesn't intercept it |
 | `Ctrl+Alt+V` | `⌃⌥V` | Open the panel |
 
 ### Changing the panel shortcut
 
-**Settings › Keyboard shortcuts › Panel shortcut › Change**, then press the combination you want. If another program already uses it, CopyPaste tells you and suggests combinations that are free on your computer.
+**Settings › Keyboard shortcuts › Panel shortcut › Change**, then press the combination you want. If another program already uses it, CoPanda tells you and suggests combinations that are free on your computer.
 
 > [!NOTE]
 > In CopyPaste 2 the shortcut was `Ctrl+Alt+C`. In 3 it's `Ctrl+Alt+V`.

@@ -2,7 +2,7 @@
 
 ## Lo básico
 
-**¿CopyPaste es gratis?**
+**¿CoPanda es gratis?**
 Sí, completamente. Sin versiones premium, sin suscripciones, sin funciones bloqueadas. Puedes usarlo donde quieras, también en toda una empresa. Lo único que necesita otros términos es redistribuirlo dentro de un producto propio: ver [COMMERCIAL.md](https://github.com/rgdevment/CopyPaste/blob/main/COMMERCIAL.md).
 
 **¿Necesito una cuenta?**
@@ -37,10 +37,10 @@ En Windows, en `%LOCALAPPDATA%\CopyPaste\`; en macOS, en `~/Library/Application 
 ## Uso
 
 **¿Reemplaza a `Ctrl+V`?**
-No. `Ctrl+V` sigue pegando lo último que copiaste, como siempre. CopyPaste se abre con su propio atajo, `Ctrl+Alt+V` (`⌃⌥V` en Mac).
+No. `Ctrl+V` sigue pegando lo último que copiaste, como siempre. CoPanda se abre con su propio atajo, `Ctrl+Alt+V` (`⌃⌥V` en Mac).
 
 **¿Puede reemplazar el historial de Windows (Win+V)?**
-Sí. Win+V guarda los últimos 25 elementos y olvida los no anclados cuando reinicias Windows. CopyPaste guarda lo que copias el tiempo que tú elijas, lo encuentra en milisegundos y te deja anclar, nombrar y pegar en otra forma. Como usa su propio atajo, Win+V sigue donde está.
+Sí. Win+V guarda los últimos 25 elementos y olvida los no anclados cuando reinicias Windows. CoPanda guarda lo que copias el tiempo que tú elijas, lo encuentra en milisegundos y te deja anclar, nombrar y pegar en otra forma. Como usa su propio atajo, Win+V sigue donde está.
 
 **¿Cómo pego solo el texto, sin formato?**
 Abre el panel y presiona **Shift+Enter** (`⇧⏎` en Mac). **Alt+Enter** (`⌥⏎`) te ofrece las demás formas: Markdown, JSON formateado, un color en otra notación, etc. Ver [[Pegar como…|Pegar-como]].
@@ -77,4 +77,4 @@ No. La 3 te ofrece traerlo y la 2 queda intacta. Ver [[Respaldo y migración|Res
 Sí. La diferencia principal: es una sola app en Windows y macOS, lee el texto de tus capturas, reconoce quince tipos de contenido y pega la misma tarjeta en otra forma. Pero cada una de esas es mejor en algo: CopyQ se puede programar y corre en Linux, Maccy es más chico y rápido, Ditto sincroniza entre equipos. El [README](https://github.com/rgdevment/CopyPaste#alternatives) tiene una comparación honesta.
 
 **¿Quién está detrás?**
-Un desarrollador, no una empresa. CopyPaste nació como herramienta personal y se compartió por si a alguien más le servía.
+Un desarrollador, no una empresa. CoPanda nació como herramienta personal y se compartió por si a alguien más le servía.

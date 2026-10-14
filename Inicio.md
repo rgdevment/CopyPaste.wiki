@@ -1,29 +1,35 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/icon_app_256.png" width="110" height="110" alt="CopyPaste"/>
+  <img src="https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/icon_app_256.png" width="110" height="110" alt="CoPanda"/>
 </p>
 
-<h1 align="center">La wiki de CopyPaste</h1>
+<h1 align="center">La wiki de CoPanda</h1>
+
+<p align="center"><em>Un pulgar extra para tu portapapeles. Antes CopyPaste.</em></p>
 
 <p align="center"><strong>Tu portapapeles, con memoria. Un historial de todo lo que copias, en tu propio equipo.</strong><br/>Sin cuentas. Sin suscripciones. Sin telemetría. Sin nube.</p>
 
 <p align="center"><a href="Home">English</a> · <strong>Español</strong></p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.2/es-7-panda.png" alt="CoPanda, un pulgar extra para tu portapapeles"/>
+</p>
+
 ---
 
-Copias un texto, después un enlace, después una captura… y cuando necesitas el texto del principio, ya no está. CopyPaste guarda cada cosa que copias (textos, imágenes, enlaces, archivos, colores, código) y te la devuelve con un atajo, donde estabas escribiendo.
+Copias un texto, después un enlace, después una captura… y cuando necesitas el texto del principio, ya no está. CoPanda guarda cada cosa que copias (textos, imágenes, enlaces, archivos, colores, código) y te la devuelve con un atajo, donde estabas escribiendo.
 
 Funciona en **Windows** y **macOS**, es gratis y de código abierto, y nada de lo que copias sale de tu equipo.
 
-![El panel de CopyPaste con el historial de lo copiado](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/demo.gif)
+![El panel de CoPanda con el historial de lo copiado](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/demo.gif)
 
 ## En 30 segundos
 
 1. [[Instálalo|Instalación]] desde la Microsoft Store o con Homebrew.
-2. Copia cosas como siempre, con `Ctrl+C` o `⌘C`. CopyPaste las guarda solo.
+2. Copia cosas como siempre, con `Ctrl+C` o `⌘C`. CoPanda las guarda solo.
 3. Cuando necesites algo de antes, presiona **`Ctrl+Alt+V`** en Windows o **`⌃⌥V`** en Mac.
 4. Escribe un par de letras para encontrarlo y presiona **Enter**. Se pega donde estabas.
 
-Eso es todo. `Ctrl+V` sigue funcionando igual que siempre: CopyPaste no lo toca.
+Eso es todo. `Ctrl+V` sigue funcionando igual que siempre: CoPanda no lo toca.
 
 ## Para empezar
 
@@ -53,4 +59,4 @@ Eso es todo. `Ctrl+V` sigue funcionando igual que siempre: CopyPaste no lo toca.
 
 ---
 
-CopyPaste es libre y de código abierto bajo la GPL-3.0. El código, los reportes y las versiones están en el [repositorio principal](https://github.com/rgdevment/CopyPaste).
+CoPanda es libre y de código abierto bajo la GPL-3.0. El código, los reportes y las versiones están en el [repositorio principal](https://github.com/rgdevment/CopyPaste).

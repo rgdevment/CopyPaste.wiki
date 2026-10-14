@@ -1,8 +1,8 @@
 # Tipos de contenido
 
-CopyPaste mira lo que copiaste y lo reconoce solo. Cada tipo tiene su ícono, su filtro, su vista y sus propias formas de [[pegarse|Pegar-como]].
+CoPanda mira lo que copiaste y lo reconoce solo. Cada tipo tiene su ícono, su filtro, su vista y sus propias formas de [[pegarse|Pegar-como]].
 
-![Filtrando el historial con #imagen](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/es-2-filters.png)
+![Filtrando el historial con #imagen](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.2/es-2-filters.png)
 
 ## Los quince tipos
 
@@ -42,7 +42,7 @@ Todo eso pasa **en tu equipo**: la imagen no se sube a ninguna parte para leerla
 
 ## Lo que no se guarda
 
-Si una app marca lo que copia como **secreto**, CopyPaste ni siquiera lo lee. Lo hacen la mayoría de los gestores de contraseñas, como 1Password o Bitwarden.
+Si una app marca lo que copia como **secreto**, CoPanda ni siquiera lo lee. Lo hacen la mayoría de los gestores de contraseñas, como 1Password o Bitwarden.
 
 Pero ojo: una contraseña que copias desde un archivo de texto no lleva esa marca y se guarda como cualquier texto. Los tokens tienen su propio tipo justamente para que sea fácil encontrarlos (`#token`) y borrarlos. Más en [[Privacidad]].
 

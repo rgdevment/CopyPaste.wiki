@@ -1,8 +1,8 @@
 # The panel
 
-The panel is CopyPaste. It appears with `Ctrl+Alt+V` (Windows) or `⌃⌥V` (Mac) over whatever you were doing, and what you choose is pasted into that same app, not into a window you then have to close.
+The panel is CoPanda. It appears with `Ctrl+Alt+V` (Windows) or `⌃⌥V` (Mac) over whatever you were doing, and what you choose is pasted into that same app, not into a window you then have to close.
 
-![The CopyPaste panel with the clipboard history](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/en-1-hero.png)
+![The CoPanda panel with the clipboard history](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.2/en-1-hero.png)
 
 ## Searching
 

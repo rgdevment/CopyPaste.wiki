@@ -1,6 +1,6 @@
 # Cómo ayudar
 
-CopyPaste mejora con el uso real. Cualquier aporte suma, aunque no programes.
+CoPanda mejora con el uso real. Cualquier aporte suma, aunque no programes.
 
 | Lo que quieres | Cómo |
 | :-- | :-- |
@@ -13,7 +13,7 @@ CopyPaste mejora con el uso real. Cualquier aporte suma, aunque no programes.
 
 ## Traducir
 
-Hoy CopyPaste habla español (Chile) e inglés (EE. UU.). Los textos no están en un archivo de traducciones aparte: cada frase vive en el código junto a su par, como `("español", "english")` en Rust y como dos objetos con las mismas claves en TypeScript.
+Hoy CoPanda habla español (Chile) e inglés (EE. UU.). Los textos no están en un archivo de traducciones aparte: cada frase vive en el código junto a su par, como `("español", "english")` en Rust y como dos objetos con las mismas claves en TypeScript.
 
 Sumar un tercer idioma significa que ese par se vuelve una lista, así que **abre un reporte primero** para acordar la forma antes de traducir 300 frases.
 
@@ -22,7 +22,7 @@ Si traduces:
 - frases cortas: el espacio en pantalla es poco;
 - tono neutro, tuteando al lector;
 - respeta los marcadores como `{one}`;
-- no traduzcas nombres propios (CopyPaste, Windows…);
+- no traduzcas nombres propios (CoPanda, Windows…);
 - cambia lo que dicen las claves, nunca las claves.
 
 Los detalles, con la lista de archivos, están en el [README](https://github.com/rgdevment/CopyPaste#localization-help-translate-copypaste).

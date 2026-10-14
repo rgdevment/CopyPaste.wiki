@@ -2,7 +2,7 @@
 
 Abre **Ajustes** desde el ícono de la bandeja o de la barra de menús (clic derecho › *Ajustes…*), o con `F1` desde el panel (`⌘,` en Mac).
 
-![La sección Apariencia de Ajustes](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.0/es-5-settings.png)
+![La sección Apariencia de Ajustes](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.2/es-5-settings.png)
 
 No hay botones de *Guardar* ni *Cancelar*: cada cambio se aplica y se guarda en el momento.
 
@@ -12,13 +12,13 @@ Ajustes tiene seis secciones.
 
 **Idioma**
 
-- **Idioma**: español o inglés. Por defecto, *El del sistema*: si tu equipo está en español (de cualquier país), CopyPaste habla español; en cualquier otro idioma, habla inglés.
+- **Idioma**: español o inglés. Por defecto, *El del sistema*: si tu equipo está en español (de cualquier país), CoPanda habla español; en cualquier otro idioma, habla inglés.
 
 **Comportamiento**
 
-- **Arranca con la sesión**: CopyPaste se abre al iniciar sesión y espera en la bandeja. No necesita permisos de administrador.
+- **Arranca con la sesión**: CoPanda se abre al iniciar sesión y espera en la bandeja. No necesita permisos de administrador.
 - **Ocultar al hacer clic fuera**: el panel se va solo en cuanto haces clic en otra ventana.
-- **Permiso para pegar** (solo Mac): muestra si macOS le dio a CopyPaste el permiso de Accesibilidad. Sin él, lo que eliges queda en el portapapeles y lo pegas tú. El botón **Conceder** te lleva a Ajustes del Sistema. Más en [[Primeros pasos|Primeros-pasos#en-mac-el-permiso-para-pegar]].
+- **Permiso para pegar** (solo Mac): muestra si macOS le dio a CoPanda el permiso de Accesibilidad. Sin él, lo que eliges queda en el portapapeles y lo pegas tú. El botón **Conceder** te lleva a Ajustes del Sistema. Más en [[Primeros pasos|Primeros-pasos#en-mac-el-permiso-para-pegar]].
 
 ## Apariencia
 

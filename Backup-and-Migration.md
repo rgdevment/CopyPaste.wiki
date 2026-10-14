@@ -29,9 +29,9 @@ When it finishes, it tells you how many items came in and how many were already 
 ## Moving to another computer
 
 1. On the old computer: **Export…** and save the `.cpbackup` to a USB drive or wherever you like.
-2. On the new computer: install CopyPaste and use **Choose a file…**.
+2. On the new computer: install CoPanda and use **Choose a file…**.
 
-It also works between Windows and Mac. If the file comes from the other system, CopyPaste warns you that some of it may not paste the same: for example, the path to a file that only existed on the other computer.
+It also works between Windows and Mac. If the file comes from the other system, CoPanda warns you that some of it may not paste the same: for example, the path to a file that only existed on the other computer.
 
 ## Coming from CopyPaste 2
 
@@ -58,11 +58,11 @@ While it crosses over, the panel pauses for a moment and comes back on its own w
 
 ## A completely clean slate
 
-1. Quit CopyPaste: right click the icon › *Quit CopyPaste*.
+1. Quit CoPanda: right click the icon › *Quit CoPanda*.
 2. Delete the data folder. **Settings › History › Data folder › Open folder** takes you there:
    - Windows: `%LOCALAPPDATA%\CopyPaste\`
    - macOS: `~/Library/Application Support/CopyPaste/`
-3. Open CopyPaste again. It is like a fresh installation, welcome tour included.
+3. Open CoPanda again. It is like a fresh installation, welcome tour included.
 
 ## What is in the data folder
 
