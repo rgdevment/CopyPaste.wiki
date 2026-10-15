@@ -22,8 +22,6 @@ The installer is signed with a self-issued certificate rather than a purchased o
 
 If you'd rather not see those warnings, use the Microsoft Store.
 
-**winget**: not in the catalogue yet. Coming soon.
-
 > [!NOTE]
 > The Scoop bucket carries CopyPaste 2, not 3.
 

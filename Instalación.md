@@ -22,8 +22,6 @@ El instalador está firmado con un certificado propio, no con uno comprado, así
 
 Si prefieres no ver esas advertencias, usa la Microsoft Store.
 
-**winget**: todavía no está en el catálogo. Llegará pronto.
-
 > [!NOTE]
 > El bucket de Scoop tiene CopyPaste 2, no la 3.
 
