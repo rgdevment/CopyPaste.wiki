@@ -2,7 +2,7 @@
 
 **Everything stays on your computer.** CoPanda has no accounts, no servers, no cloud, no telemetry and no analytics. That is not a marketing promise: the code is open, and you can read it or watch the network while you use it.
 
-![CoPanda is private by design](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.2/en-4-privacy.png)
+![CoPanda is private by design](https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/screens/3.2/en-4-privacy.png)
 
 The full policy is in [PRIVACY.md](https://github.com/rgdevment/CopyPaste/blob/main/PRIVACY.md). This page is the practical summary.
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/icon_app_256.png" width="110" height="110" alt="CoPanda"/>
+  <img src="https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/brand/icon_app_256.png" width="110" height="110" alt="CoPanda"/>
 </p>
 
 <h1 align="center">La wiki de CoPanda</h1>
@@ -11,7 +11,7 @@
 <p align="center"><a href="Home">English</a> · <strong>Español</strong></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/3.2/es-7-panda.png" alt="CoPanda, un pulgar extra para tu portapapeles"/>
+  <img src="https://raw.githubusercontent.com/rgdevment/CopyPaste/main/resources/screens/3.2/es-7-panda.png" alt="CoPanda, un pulgar extra para tu portapapeles"/>
 </p>
 
 ---
