@@ -18,6 +18,15 @@ En la hoja *Pegar como…*:
 - o presiona el **número** de una forma (`1` a `9`) para pegarla directo;
 - `Esc` o `Tab` cierran la hoja sin pegar.
 
+## Sin abrir el panel
+
+Dos atajos globales pegan lo último de tu historial (lo que está arriba en el panel) desde cualquier app:
+
+- `Alt+Shift+V` (`⌃⇧V` en Mac) lo pega **en texto plano**: un texto con formato llega como el puro texto, una imagen como el texto que CoPanda leyó en ella (nada, si no tiene) y los archivos como sus rutas.
+- `Ctrl+Alt+P` (`⌃⌥P` en Mac) muestra una tarjeta pequeña **Pegar como…** junto al puntero con las mismas formas que la hoja. Presiona el número de una forma (`1` a `9`), o muévete con `↑` `↓` y pega con `Enter`; `←` `→` pasan a algo más antiguo o más reciente del historial; `Esc` o un clic fuera la cierran sin pegar.
+
+Lo que eliges cae donde estabas escribiendo. Puedes cambiar o quitar ambos atajos en [[Ajustes|Ajustes#atajos-de-teclado]].
+
 ## Qué formas ofrece cada tipo
 
 | Tipo | Formas |

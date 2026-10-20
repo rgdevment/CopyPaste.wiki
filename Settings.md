@@ -41,10 +41,18 @@ The **preview** changes as you adjust. **Reset the appearance** puts everything 
 
 ## Keyboard shortcuts
 
-- **Panel shortcut**: the one that opens the panel from anywhere. By default `Ctrl+Alt+V` (Windows) or `⌃⌥V` (Mac). **Change**, press the new combination and you are done; *Leave it as it is* cancels.
-- **What the panel answers to**: the list of keys that work while the panel is open. The full list is in [[Keyboard shortcuts|Keyboard-Shortcuts]].
+**Anywhere**
 
-If another program already uses your combination, a notice appears here with a list of free combinations.
+- **Panel shortcut**: the one that opens the panel from anywhere. By default `Ctrl+Alt+V` (Windows) or `⌃⌥V` (Mac). **Change**, press the new combination and you are done; *Leave it as it is* cancels.
+- **Paste as copied**: `Ctrl+V` (`⌘V` on a Mac), the normal paste of the app you're in. It's there as a reminder and can't be changed.
+- **Paste as plain text**: pastes the latest item as text alone, without opening the panel. By default `Alt+Shift+V` (Windows) or `⌃⇧V` (Mac).
+- **Paste as…**: shows a small card next to the pointer with the ways to paste the latest item. By default `Ctrl+Alt+P` (Windows) or `⌃⌥P` (Mac).
+
+The last two also have **Remove**, which leaves them *Not set*; the button then says **Set** so you can assign one again.
+
+If you pick a combination another CoPanda shortcut already uses, it isn't accepted and a message tells you why. If another program already uses it, a notice appears on that line with a list of combinations that are free right now.
+
+- **What the panel answers to**: the list of keys that work while the panel is open. The full list is in [[Keyboard shortcuts|Keyboard-Shortcuts]].
 
 ## History
 

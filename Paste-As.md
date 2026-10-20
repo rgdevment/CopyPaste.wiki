@@ -18,6 +18,15 @@ In the *Paste as…* sheet:
 - or press a form's **number** (`1` to `9`) to paste it directly;
 - `Esc` or `Tab` close the sheet without pasting.
 
+## Without opening the panel
+
+Two global shortcuts paste the latest item of your history (the one at the top of the panel) from any app:
+
+- `Alt+Shift+V` (`⌃⇧V` on a Mac) pastes it **as plain text**: text with formatting arrives as just the text, an image as the text CoPanda read in it (nothing, if it has none), and files as their paths.
+- `Ctrl+Alt+P` (`⌃⌥P` on a Mac) shows a small **Paste as…** card next to the pointer with the same forms as the sheet. Press a form's number (`1` to `9`), or move with `↑` `↓` and paste with `Enter`; `←` `→` move to an older or newer item of the history; `Esc` or a click outside close it without pasting.
+
+What you choose lands where you were typing. You can change or remove both shortcuts in [[Settings|Settings#keyboard-shortcuts]].
+
 ## The forms each kind offers
 
 | Kind | Forms |

@@ -41,10 +41,18 @@ La **vista previa** cambia mientras ajustas. **Restablecer la apariencia** vuelv
 
 ## Atajos de teclado
 
-- **Atajo del panel**: el que abre el panel desde cualquier parte. Por defecto `Ctrl+Alt+V` (Windows) o `⌃⌥V` (Mac). **Cambiar**, presiona la combinación nueva y listo; *Dejarlo como está* cancela.
-- **Lo que responde el panel**: la lista de teclas que funcionan con el panel abierto. Está completa en [[Atajos de teclado|Atajos-de-teclado]].
+**En cualquier parte**
 
-Si otro programa ya usa tu combinación, aquí aparece un aviso y una lista de combinaciones libres.
+- **Atajo del panel**: el que abre el panel desde cualquier parte. Por defecto `Ctrl+Alt+V` (Windows) o `⌃⌥V` (Mac). **Cambiar**, presiona la combinación nueva y listo; *Dejarlo como está* cancela.
+- **Pegar como se copió**: `Ctrl+V` (`⌘V` en Mac), el pegar normal de la app donde estás. Está como recordatorio y no se puede cambiar.
+- **Pegar en texto plano**: pega lo último como texto solo, sin abrir el panel. Por defecto `Alt+Shift+V` (Windows) o `⌃⇧V` (Mac).
+- **Pegar como…**: muestra una tarjeta pequeña junto al puntero con las formas de pegar lo último. Por defecto `Ctrl+Alt+P` (Windows) o `⌃⌥P` (Mac).
+
+Los dos últimos también tienen **Quitar**, que los deja *Sin asignar*; entonces el botón dice **Asignar** para ponerles uno otra vez.
+
+Si eliges una combinación que ya usa otro atajo de CoPanda, no se acepta y un mensaje te dice por qué. Si otro programa ya la usa, en esa línea aparece un aviso y una lista de combinaciones libres en este momento.
+
+- **Lo que responde el panel**: la lista de teclas que funcionan con el panel abierto. Está completa en [[Atajos de teclado|Atajos-de-teclado]].
 
 ## Historial
 
