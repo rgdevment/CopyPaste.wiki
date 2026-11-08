@@ -30,7 +30,7 @@ Si prefieres no ver esas advertencias, usa la Microsoft Store.
 **Homebrew** (recomendado): elige solo la versión para tu chip, Apple Silicon o Intel.
 
 ```sh
-brew tap rgdevment/tap && brew install --cask copanda
+brew tap rgdevment/tap && brew trust rgdevment/tap && brew install --cask copanda
 ```
 
 Después CoPanda se actualiza solo desde **Ajustes › Acerca de**, y `brew upgrade --cask` también sigue funcionando.
@@ -49,7 +49,7 @@ Abre el `.dmg` y arrastra CoPanda a **Aplicaciones**. Ábrelo desde ahí, no des
 Llegan antes que a nadie y pueden fallar. Si te animas:
 
 ```sh
-brew tap rgdevment/tap && brew install --cask copanda-beta
+brew tap rgdevment/tap && brew trust rgdevment/tap && brew install --cask copanda-beta
 ```
 
 En Windows, las versiones de prueba aparecen marcadas como *Pre-release* en [GitHub Releases](https://github.com/rgdevment/CopyPaste/releases). La Microsoft Store solo entrega versiones estables.

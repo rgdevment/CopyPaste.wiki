@@ -30,7 +30,7 @@ If you'd rather not see those warnings, use the Microsoft Store.
 **Homebrew** (recommended): picks the build for your chip, Apple Silicon or Intel.
 
 ```sh
-brew tap rgdevment/tap && brew install --cask copanda
+brew tap rgdevment/tap && brew trust rgdevment/tap && brew install --cask copanda
 ```
 
 Afterwards CoPanda updates itself from **Settings › About**, and `brew upgrade --cask` keeps working too.
@@ -49,7 +49,7 @@ Open the `.dmg` and drag CoPanda into **Applications**. Open it from there, not 
 They arrive before anyone else's and can break. If you're up for it:
 
 ```sh
-brew tap rgdevment/tap && brew install --cask copanda-beta
+brew tap rgdevment/tap && brew trust rgdevment/tap && brew install --cask copanda-beta
 ```
 
 On Windows, test versions are marked *Pre-release* on [GitHub Releases](https://github.com/rgdevment/CopyPaste/releases). The Microsoft Store only delivers stable versions.
