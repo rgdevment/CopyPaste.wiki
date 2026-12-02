@@ -67,7 +67,7 @@ Hover over a card, or select it with the arrow keys, and its actions appear:
 | **Pin** | `Ctrl+P` · `⌘P` | Keeps it on top and safe from every automatic cleanup |
 | **Delete** | `Delete` · `⌘⌫` | Removes it from the history |
 
-Links open through [LinkUnbound](https://github.com/rgdevment/LinkUnbound) if you have it installed, so it can pick the browser; otherwise in your default browser.
+Links open through [TaBear](https://www.tabear.app/) if you have it installed, so it can pick the browser; otherwise in your default browser.
 
 If the file behind a card no longer exists (you deleted or moved it), the card says **Not found** and only lets you name, pin or delete it.
 

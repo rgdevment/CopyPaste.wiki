@@ -67,7 +67,7 @@ Pasa el mouse sobre una tarjeta, o selecciónala con las flechas, y aparecen sus
 | **Anclar** | `Ctrl+P` · `⌘P` | La fija arriba y la protege de todo borrado automático |
 | **Borrar** | `Supr` · `⌘⌫` | La quita del historial |
 
-Los enlaces se abren con [LinkUnbound](https://github.com/rgdevment/LinkUnbound) si lo tienes instalado, para que elija el navegador; si no, con tu navegador predeterminado.
+Los enlaces se abren con [TaBear](https://www.tabear.app/) si lo tienes instalado, para que elija el navegador; si no, con tu navegador predeterminado.
 
 Si el archivo detrás de una tarjeta ya no existe (lo borraste o lo moviste), la tarjeta dice **No encontrado** y solo te deja ponerle nombre, anclarla o borrarla.
 
