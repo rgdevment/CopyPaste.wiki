@@ -25,7 +25,7 @@ Si traduces:
 - no traduzcas nombres propios (CoPanda, Windows…);
 - cambia lo que dicen las claves, nunca las claves.
 
-Los detalles, con la lista de archivos, están en el [README](https://github.com/rgdevment/CopyPaste#localization-help-translate-copypaste).
+Los detalles, con los pasos y la lista de traductores, están en [TRANSLATING.md](https://github.com/rgdevment/CopyPaste/blob/main/TRANSLATING.md).
 
 ## Contribuir código
 

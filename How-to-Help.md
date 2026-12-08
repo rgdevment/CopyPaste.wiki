@@ -25,7 +25,7 @@ If you translate:
 - do not translate proper names (CoPanda, Windows…);
 - change what the keys say, never the keys.
 
-The details, with the list of files, are in the [README](https://github.com/rgdevment/CopyPaste#localization-help-translate-copypaste).
+The details, with the steps and the list of translators, are in [TRANSLATING.md](https://github.com/rgdevment/CopyPaste/blob/main/TRANSLATING.md).
 
 ## Contributing code
 
